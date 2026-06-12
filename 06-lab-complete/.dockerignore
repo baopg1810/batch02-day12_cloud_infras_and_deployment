@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+!day-07-lab-data-foundations/data/**/*.md
+!day-07-lab-data-foundations/data/*.md
+venv/
+.venv/
+.git/
+*.md
+tests/
+.DS_Store
